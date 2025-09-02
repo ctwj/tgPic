@@ -1,0 +1,17 @@
+node_modules/
+pnpm-lock.ymal
+.env
+.env.local/
+.env.development/
+.env.development.local/
+.env.test/
+.env.test.local/
+.env.production/
+.env.production.local/
+.next/
+.out/
+.serverless/
+.webpack/
+.webpack-assets.json
+.webpack-stats.json
+bower_components/

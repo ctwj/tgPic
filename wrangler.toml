@@ -1,12 +1,12 @@
-name = "tg-image"
-compatibility_date = "2023-01-01"
+name = "tg-pic"
+compatibility_date = "2025-09-02"
 main = "src/index.js"
 
 [vars]
 # 可以在这里设置默认环境变量
-TG_Bot_Token = "8116484812:AAHIfsz9iFiMwWi2_BwQ1kuUrRWQgkCcdRw"
-TG_Chat_ID = "-1002509744447"
-JWT_SECRET = "your-jwt-secret-key-change-this-in-production"
+TG_Bot_Token = "8318452580:AAGZEpMI5m9mIdAFs_gXBUSB21owR40AKhg"
+TG_Chat_ID = "-1002920022130"
+JWT_SECRET = "your-jwt1-secret-key-this-in-production"
 
 # 注意：在部署前，请先创建这些 KV 命名空间，并将生成的 ID 填入下面的配置中
 # 使用以下命令创建 KV 命名空间（Wrangler 4.x 版本）：
@@ -17,11 +17,11 @@ JWT_SECRET = "your-jwt-secret-key-change-this-in-production"
 
 [[kv_namespaces]]
 binding = "img_url"
-id = "da52b8e6711b48a1ad6abf367e3ae44a"
+id = "ffb5d4d723894058971947ec7ab918dc"
 
 [[kv_namespaces]]
 binding = "users"
-id = "35d724932d7f40cba53e6b9c0e7221f2"
+id = "d46519e28314457f81e93234e570860d"
 
 [site]
 bucket = "./public"
